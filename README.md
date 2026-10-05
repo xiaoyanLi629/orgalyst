@@ -76,7 +76,7 @@ The diagram is generated from this repository with [archify](https://github.com/
 
 ## Try it live
 
-A judge account is open on our web instance: **https://u598784-yymh-c3389f55.weste.seetacloud.com:8443/** — account `judge`, password `orgalyst-judge-2026`. Sample images are on the server under `/root/autodl-fs/AI4S/e5/data/` (say, for example, *"analyse the 4 intestinal organoid images under /root/autodl-fs/AI4S/e5/data/intestine and generate a report"*), or upload your own bright-field images from the right-hand panel. The instance is a single cloud GPU and may be offline outside the review period; the [demo video](https://huggingface.co/XiaoyanLi/orgalyst-weights/resolve/main/demo/orgalyst_demo.mp4) ([English narration](https://huggingface.co/XiaoyanLi/orgalyst-weights/resolve/main/demo/orgalyst_demo_en.mp4)) and Appendix A of the technical report are the fallback.
+A judge account is open on our web instance: **https://u598784-p1vu-e3226650.weste.seetacloud.com:8443/** — account `judge`, password `orgalyst-judge-2026`. Sample images are on the server under `/root/autodl-fs/AI4S/e5/data/` (say, for example, *"analyse the 4 intestinal organoid images under /root/autodl-fs/AI4S/e5/data/intestine and generate a report"*), or upload your own bright-field images from the right-hand panel. The instance is a single cloud GPU and may be offline outside the review period; the [demo video](https://huggingface.co/XiaoyanLi/orgalyst-weights/resolve/main/demo/orgalyst_demo.mp4) ([English narration](https://huggingface.co/XiaoyanLi/orgalyst-weights/resolve/main/demo/orgalyst_demo_en.mp4)) and Appendix A of the technical report are the fallback.
 
 ## Quick start
 
